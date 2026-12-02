@@ -48,7 +48,6 @@ img{max-width:100%}
 
 /* ---------- панели поверх карты ---------- */
 .topbar{position:fixed;left:0;right:0;top:0;display:flex;justify-content:center;pointer-events:none;z-index:10}
-.topbar .dots{position:absolute;right:0}
 .dots{display:flex}
 .dots button{cursor:pointer;padding:0}
 .corner{position:fixed;left:0;bottom:0;z-index:10}

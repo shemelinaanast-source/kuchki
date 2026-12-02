@@ -10,6 +10,7 @@
   <!-- base.css — механика (не трогать), style.css — дизайн -->
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/switch.css">
 </head>
 <body>
 
@@ -17,11 +18,14 @@
 
 <header class="topbar">
   <h1 class="title">What inspired me</h1>
-  <div class="dots" role="group" aria-label="Цвет полосы"></div>
 </header>
 
+<nav class="switch" aria-label="Вид">
+  <a href="index.html">туман</a>
+  <a href="classic.html" aria-current="page">линия</a>
+</nav>
+
 <div class="corner">
-  <a class="to-fog" href="index.html">← в туман</a>
   <div class="note" id="note"><span id="noteText"></span><button id="clearBtn" type="button">начать с чистого</button></div>
   <div class="zoom">
     <button id="zOut" type="button" aria-label="Отдалить">−</button>

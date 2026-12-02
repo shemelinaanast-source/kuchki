@@ -68,9 +68,6 @@ body.dragging{cursor:grabbing}
 
 .out{position:fixed;right:24px;top:24px;background:none;border:0;font:inherit;font-size:12px;cursor:pointer;color:var(--ink);opacity:.5;z-index:200}
 .out:hover{opacity:1}
-.classic{position:fixed;right:24px;bottom:20px;font-size:11px;color:var(--soft);text-decoration:none;opacity:.6;z-index:5}
-.classic:hover{opacity:1;color:var(--ink)}
-body:has(#inside.on) .classic{display:none}
 
 /* лёгкое зерно, чтобы туман не был пластиковым */
 .grain{position:fixed;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.16;z-index:500;

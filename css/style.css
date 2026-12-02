@@ -33,7 +33,6 @@ button,input{font:inherit;color:inherit}
 /* ---------- шапка карты ---------- */
 .topbar{padding-top:calc(env(safe-area-inset-top,0px) + 16px)}
 .title{margin:0;font:400 48px/1 var(--serif);text-transform:uppercase;letter-spacing:0;color:var(--ink)}
-.topbar .dots{top:calc(env(safe-area-inset-top,0px) + 30px);right:32px}
 
 /* точки выбора цвета полосы */
 .dots{gap:6px}
@@ -91,8 +90,6 @@ button,input{font:inherit;color:inherit}
 .corner button:hover{color:var(--ink)}
 .note button{text-decoration:underline dotted;text-underline-offset:3px}
 .zoom{display:flex;gap:4px}
-.to-fog{color:var(--grey);text-decoration:none}
-.to-fog:hover{color:var(--ink)}
 
 /* ---------- строка ввода справа внизу ---------- */
 .dock{left:auto;right:38px;bottom:calc(env(safe-area-inset-bottom,0px) + 30px);transform:none;width:auto}
@@ -182,7 +179,6 @@ button.song{background:none;border:0;padding:0;cursor:pointer}
 
 @media (max-width:640px){
   .title,.band-title{font-size:32px}
-  .topbar .dots{top:auto;bottom:-22px;right:16px}
   .dock{left:16px;right:16px}
   .composer{width:auto;flex:1}
   .pop{width:auto;left:0}

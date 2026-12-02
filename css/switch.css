@@ -1,0 +1,11 @@
+/* switch.css — тихий переключатель между двумя видами: туман и линия.
+   Один и тот же на обеих страницах, левый верхний угол. */
+.switch{position:fixed;left:24px;top:calc(env(safe-area-inset-top,0px) + 22px);z-index:600;display:flex;gap:14px;
+  font:400 11px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.02em}
+.switch a{color:#9A9A9A;text-decoration:none;padding:4px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.switch a:hover{color:#151515}
+.switch a[aria-current="page"]{color:#151515;border-bottom-color:currentColor;pointer-events:none}
+/* внутри кучки переключатель не нужен — там свой выход */
+body:has(#inside.on) .switch,body.space-on .switch{opacity:0;pointer-events:none}
+.switch{transition:opacity .4s}
+@media (max-width:640px){.switch{left:16px;top:calc(env(safe-area-inset-top,0px) + 14px)}}

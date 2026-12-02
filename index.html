@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&family=Instrument+Serif&family=Chewy&display=swap">
   <link rel="stylesheet" href="css/fog.css">
+  <link rel="stylesheet" href="css/switch.css">
 </head>
 <body>
 
@@ -27,7 +28,10 @@
 
 <div id="ghost" hidden spellcheck="false"></div>
 <div class="grain"></div>
-<a class="classic" href="classic.html" title="Классическая версия: линия, новая кучка, удаление">классика</a>
+<nav class="switch" aria-label="Вид">
+  <a href="index.html" aria-current="page">туман</a>
+  <a href="classic.html">линия</a>
+</nav>
 <div class="hint" id="hint">тяни — бродить · колесо — глубже · клик — внутрь · перетащи файл или просто печатай</div>
 <div class="whisper" id="whisper"></div>
 <audio id="player" preload="auto"></audio>
